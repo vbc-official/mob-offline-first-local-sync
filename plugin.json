@@ -1,0 +1,17 @@
+{
+  "name": "mob-offline-first-local-sync",
+  "displayName": "Offline-First Mobile Data Storage and Conflict-Safe Background Sync (Lưu trữ Dữ liệu Mobile Offline-First và Đồng bộ Nền An toàn Xung đột)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-offline-first-local-sync",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Offline-First Mobile Data Storage and Conflict-Safe Background Sync | Lưu trữ Dữ liệu Mobile Offline-First và Đồng bộ Nền An toàn Xung đột - Xây dựng tầng lưu trữ mobile offline-first",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-offline-first-local-sync (Lưu trữ Dữ liệu Mobile Offline-First và Đồng bộ Nền An toàn Xung đột) to my current task",
+    "Validate inputs and checklist for mob-offline-first-local-sync"
+  ]
+}
